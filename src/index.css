@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  padding: 28px;
+  width: 420px;
+  border-radius: 14px;
+  color: white;
+}
+
+/* LOGIN */
+.login-card {
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.2);
+}
+
+.title {
+  text-align: center;
+  color: #38bdf8;
+}
+
+.subtitle {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* TOP BAR */
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.timer {
+  color: red;
+  font-weight: bold;
+}
+
+/* OPTIONS */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #334155;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: red;
+}
+
+.option.active {
+  border-color: red;
+  background: #1e293b;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+}
+
+.option.active .dot {
+  background: red;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 14px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* CERTIFICATE */
+.certificate {
+  background: white;
+  color: black;
+  padding: 40px;
+  width: 600px;
+  text-align: center;
+  border: 6px double black;
+}
+
+.cert-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cert-text {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.cert-name {
+  font-size: 26px;
+  margin: 16px 0;
+  color: darkred;
+}
+
+.cert-box {
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  margin: 20px 0;
+  padding: 10px 0;
+}
+
+.cert-footer {
+  margin-top: 20px;
+  font-style: italic;
+}
